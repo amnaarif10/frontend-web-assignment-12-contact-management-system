@@ -17,7 +17,7 @@ function addcontact() {
 
 
 function viewcontacts() {
-    console.log("===== ALL CONTACTS =====");
+    console.log("----- ALL CONTACTS -----");
     if (contacts.length === 0) {
         console.log("no contacts found.");
         return;
@@ -68,6 +68,6 @@ while (running) {
         console.log("Exiting...");
         running = false;
     } else {
-        console.log("Invalid choice. Please enter 1 to 5.");
+        console.log("Invalid choice. Please enter 1 to 5");
     }
 }
