@@ -49,25 +49,30 @@ function removecontact() {
         console.log("Contact does not exist.");
     }
 }
-let running = true;
 
-while (running) {
+while (true) {
     let choice = prompt(
         "1. Add Contact 2. View Contacts 3. Search Contact 4. Remove Contact 5. Exit"
     );
 
     if (choice === "1") {
         addcontact();
+
     } else if (choice === "2") {
         viewcontacts();
+
     } else if (choice === "3") {
         searchcontact();
+
     } else if (choice === "4") {
         removecontact();
+
     } else if (choice === "5") {
         console.log("------ Exited -----");
-        running = false;
+        break;
+
     } else {
-        console.log("Invalid choice. Please enter 1 to 5");
+        console.log("Invalid choice!");
     }
 }
+
