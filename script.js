@@ -10,9 +10,9 @@ function addcontact() {
     };
 
     contacts.push(newcontact);
-    console.log("Contact Added Successfully!");
     console.log(name);
     console.log(phone);
+    console.log("Contact Added Successfully!");
 }
 
 
