@@ -65,7 +65,7 @@ while (running) {
     } else if (choice === "4") {
         removecontact();
     } else if (choice === "5") {
-        console.log("Exiting...");
+        console.log("------ Exited -----");
         running = false;
     } else {
         console.log("Invalid choice. Please enter 1 to 5");
